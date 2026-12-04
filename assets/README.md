@@ -1,10 +1,13 @@
-# Profile photo
+# Photos
 
-Add the profile photo here as **`assets/rodri.jpg`**.
+| File | Used for |
+|---|---|
+| `rodri.jpg` | Hero portrait, PDF CV photo, social preview (Open Graph) |
+| `match-dribble.jpg` | Full-width match photo, video thumbnail |
+| `match-duel.jpg` | Gallery, video thumbnail |
+| `studio-point.jpg` | Gallery |
+| `studio-juggle.jpg` | Gallery |
 
-- Portrait orientation, 4:5 ratio works best (e.g. 1200 × 1500 px).
-- Face near the top third; the image is cropped from the top.
-- Compress it to under ~300 KB (e.g. with https://squoosh.app).
-- The same file is used as the social preview image (Open Graph).
-
-Until the file exists, the site shows "RN" initials in its place.
+To swap a photo, replace the file with one of the same name. Keep each under ~300 KB
+(https://squoosh.app works well). The studio shots blend into the page because the site
+background matches their off-white backdrop.

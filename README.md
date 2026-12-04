@@ -7,12 +7,8 @@ index.html     page content
 style.css      styles, including the print (PDF) layout
 script.js      count-up stats, scroll animations, nav, print button
 favicon.svg    site icon
-assets/        put the profile photo here as rodri.jpg
+assets/        photos (see assets/README.md)
 ```
-
-## Add the photo
-
-Save a portrait photo as `assets/rodri.jpg` (see `assets/README.md`).
 
 ## Preview locally
 

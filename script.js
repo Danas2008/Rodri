@@ -13,7 +13,7 @@
   });
 
   // Sticky nav state
-  var nav = document.getElementById('nav');
+  var nav = document.getElementById('topbar');
   function onScroll() { nav.classList.toggle('is-scrolled', window.scrollY > 8); }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
@@ -76,7 +76,7 @@
   document.querySelectorAll('.reveal').forEach(function (el) { revealObserver.observe(el); });
 
   // Highlight active nav link
-  var links = document.querySelectorAll('.nav__links a');
+  var links = document.querySelectorAll('.topbar__links a');
   var sections = Array.prototype.map.call(links, function (a) {
     return document.querySelector(a.getAttribute('href'));
   });
