@@ -2,7 +2,8 @@
 
 | File | Used for |
 |---|---|
-| `rodri.jpg` | Hero portrait, PDF CV photo, social preview (Open Graph) |
+| `rodri.jpg` | Hero portrait, PDF CV photo |
+| `og-image.jpg` | Link-sharing preview, 1200 × 630 (built from `rodri.jpg`) |
 | `match-dribble.jpg` | Full-width match photo, video thumbnail |
 | `match-duel.jpg` | Gallery, video thumbnail |
 | `studio-point.jpg` | Gallery |

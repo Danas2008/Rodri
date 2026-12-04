@@ -373,15 +373,17 @@ a.video:hover .video__go, .video__go:hover { color: #fff; border-color: #fff; }
 .contact__email {
   display: inline-block;
   font-weight: 800;
-  font-size: clamp(2rem, 9.5vw, 5rem);
+  font-size: clamp(1.4rem, 7.6vw, 4.4rem);
+  font-size: clamp(1rem, 8.6cqi, 4.4rem); /* scales with its column so the address always fits on one line */
   line-height: 0.95;
   text-decoration: none;
-  word-break: break-word;
+  white-space: nowrap;
   border-bottom: 4px solid var(--red);
   padding-bottom: 4px;
   transition: color 0.2s;
 }
 .contact__email:hover { color: var(--red); }
+.contact .row__body { container-type: inline-size; }
 .contact__list { margin-top: 36px; border-top: 2px solid var(--ink); max-width: 640px; }
 .contact__list > div {
   display: flex; justify-content: space-between; gap: 16px;
@@ -494,6 +496,7 @@ a.video:hover .video__go, .video__go:hover { color: #fff; border-color: #fff; }
   .hero__name { font-size: 30pt; line-height: 0.9; margin: 3pt 0 2pt; }
   .hero__name span { display: inline; }
   .hero__role { font-size: 11pt; }
+  .print-contact span { white-space: nowrap; }
   .print-contact { margin-top: 2pt; font-size: 8.5pt; color: #333; }
   .specs { grid-template-columns: repeat(6, auto); margin-top: 5pt; border-top-width: 1.5px; }
   .specs > div, .specs > div:nth-child(odd), .specs > div:nth-child(even), .specs > div:nth-child(3n + 1) {

@@ -42,14 +42,18 @@ git push
 
 Every push to `main` redeploys automatically. You can add a custom domain under the project's **Custom domains** tab.
 
-### Social preview image
+### Social preview (link sharing)
 
-Link previews (WhatsApp, iMessage, LinkedIn) need an absolute image URL. After the first deploy, change the
-`og:image` line in `index.html` to the full address, for example:
+When the link is shared on WhatsApp, iMessage, Facebook, LinkedIn or X, it shows
+`assets/og-image.jpg` (1200 × 630) with the title and description from the Open Graph and
+Twitter tags in `index.html`.
 
-```html
-<meta property="og:image" content="https://<project>.pages.dev/assets/rodri.jpg">
-```
+These tags need the full live address. They are set to `https://rodri.pages.dev/`, which is
+what you get if the Cloudflare Pages project is named `rodri`. If your address is different,
+replace `https://rodri.pages.dev` in the 4 places marked in the `<head>` of `index.html`.
+
+To check the preview after deploying, paste the link into https://www.opengraph.xyz.
+Apps cache previews, so a link shared before a change may keep showing the old one for a while.
 
 ## Download PDF
 
