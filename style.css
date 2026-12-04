@@ -559,6 +559,11 @@ a.contact__item:hover { border-color: rgba(198, 255, 46, 0.4); }
 .js .reveal.is-visible { opacity: 1; transform: none; }
 
 /* ---------- Breakpoints ---------- */
+@media (max-width: 639px) {
+  .hero__cta .btn { padding: 0 18px; font-size: 0.9rem; }
+  .hero__photo { max-width: 340px; }
+}
+
 @media (min-width: 640px) {
   .container { padding-inline: 32px; }
   .stats__grid { grid-template-columns: repeat(4, 1fr); }
